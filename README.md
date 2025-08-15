@@ -26,7 +26,7 @@ To run the EMR system locally, follow these steps:
 1. Clone the repository:
 
 ```bash
-git clone git@github.com:HukumaBob/emr.git
+git clone git@github.com:bilalahmed09001/emr.git
 ```
 
 2. Install dependencies:
